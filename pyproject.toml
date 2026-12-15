@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-regression"
+version = "0.1.0"
+description = "Regression-test prompts against golden cases with offline lexical scoring (contains, regex, exact, similarity)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jackson Ma" }]
+keywords = ["prompt", "regression-testing", "llm", "evaluation", "golden-cases", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+prompt-regression = "prompt_regression.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Jacksonx01/prompt-regression"
+Issues = "https://github.com/Jacksonx01/prompt-regression/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
