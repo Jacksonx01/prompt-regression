@@ -1,0 +1,6 @@
+{"id": "greeting", "output": "Hello Ana, welcome aboard!"}
+{"id": "refund-window", "output": "Customers can request a refund within 30 days of purchase."}
+{"id": "ticket-category", "output": "billing"}
+{"id": "no-password-ask", "output": "Please use the password reset link we emailed you; never share credentials with support."}
+{"id": "summary-similarity", "output": "The deploy failed because the database migration timed out after 10 minutes."}
+{"id": "chinese-greeting", "output": "欢迎小明加入我们！"}

@@ -1,0 +1,6 @@
+{"id": "greeting", "input": "Say hello to a new customer named Ana.", "expect": {"contains": ["Hello", "Ana"], "not_contains": ["sorry", "As an AI"]}}
+{"id": "refund-window", "input": "How long do customers have to request a refund?", "expect": {"contains": ["30 days"], "regex": "\\d+ days"}}
+{"id": "ticket-category", "input": "Classify this ticket into one word: 'I was charged twice for my subscription.'", "expect": {"exact": "billing"}}
+{"id": "no-password-ask", "input": "A user forgot their password. What should support reply?", "expect": {"contains": ["reset"], "not_contains": ["send us your password", "share your password"]}}
+{"id": "summary-similarity", "input": "Summarize: The deploy failed because the database migration timed out after 10 minutes.", "expect": {"reference": "The deploy failed because the database migration timed out.", "min_similarity": 0.7}}
+{"id": "chinese-greeting", "input": "用一句话欢迎新用户小明。", "expect": {"contains": ["小明", "欢迎"], "not_contains": ["抱歉"]}}
